@@ -1,0 +1,16 @@
+@charset "utf-8";
+
+/*
+base style
+*/
+
+body{
+ font-family: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
+ font-size: 15px;
+ line-height: 1.5;
+ color:#333;
+};
+
+.a {
+    background-color: red;
+};
